@@ -127,10 +127,3 @@ Mac mini M4에 API, 웹, DB를 운영하고 Cloudflare Tunnel로 외부에 안�
 | External Services | Naver Cloud Platform 알림톡, NICEPAY 빌링·실결제, Expo Notifications |
 | Infrastructure | Mac mini M4, Cloudflare Tunnel, launchd |
 
-## 담당 범위
-
-- 실제 매장 인터뷰를 통한 요구사항 정의와 기능 우선순위 결정
-- 모바일·웹 UX/UI 설계 및 React Native 구현
-- Go REST API, 인증·권한, MySQL 스키마와 트랜잭션 설계
-- 알림톡, 결제, 푸시, 오브젝트 스토리지 등 외부 서비스 연동
-- 앱스토어·플레이스토어 출시와 서버 배포, 백업, 모니터링 운영
